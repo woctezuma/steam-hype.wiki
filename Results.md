@@ -1,3 +1,5 @@
+Upcoming games with more than 5,000 followers, as of August 16, 2019, are shown below:
+
   1) Mount & Blade II: Bannerlord (appID=[261550](https://steamdb.info/app/261550/) ; #followers = 459718)
   2) Cyberpunk 2077 (appID=[1091500](https://steamdb.info/app/1091500/) ; #followers = 416989)
   3) Halo: The Master Chief Collection (appID=[976730](https://steamdb.info/app/976730/) ; #followers = 255182)
